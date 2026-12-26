@@ -1,0 +1,12 @@
+name: WSL benchmark orchestrator via Windows-AGI-Mesh reusable workflow
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke-test-wsl-benchmark-orchestrator:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/agi-mesh-wsl-benchmark-agents.yml@cb3b78d8dd1b6e6be84e1d4e223b462428de1b38
+    with:
+      source_ref: cb3b78d8dd1b6e6be84e1d4e223b462428de1b38
