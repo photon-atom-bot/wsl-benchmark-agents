@@ -1,0 +1,16 @@
+name: Validate repository-specific Copilot skill
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/skills/wsl-benchmark-agents/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-skill:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/copilot-skill-consumer-validation.yml@510ad1b45fc26fc36f0169b5690708c0e7a2dfe5
+    with:
+      consumer_id: wsl-benchmark-agents
