@@ -17,3 +17,11 @@ Use this skill for changes in `photon-atom-bot/wsl-benchmark-agents`. The README
    - For a behavior change that warrants tests, prefer the README-documented unit command, `python -m unittest discover -s tests -v`, only when appropriate dependencies are available and running it is authorized. The README states these unit tests do not access external services; do not extend that statement to undocumented tests or other commands.
    - For benchmark/performance work, first clarify the requested scope and avoid expensive, long-running, or hardware-affecting workloads unless explicitly asked. Do not infer that a test suite or benchmark measures real-agent or photonic/quantum performance.
 5. Report the files changed, the exact checks actually run and their outcomes, and any limitations. Separate repository documentation from observed verification; if no test was run, say so. Never imply runtime, external-service, production-readiness, or hardware validation without direct evidence.
+
+## Zenith Training and Brainwave Inference Context
+
+- Perform model training locally in the configured Zenith environment. Project Brainwave is an FPGA target for inference with an already-trained model; it is not a training accelerator.
+- Keep training, model conversion/compatibility, and inference/deployment as separate stages. Treat Brainwave as a possible inference destination only after training has produced an identified artifact.
+- Do not assume a Zenith runner, hardware details, commands, data or artifact paths, resource limits, Brainwave model format, compiler/runtime, endpoint, service, or credentials. Follow only configuration documented in the project or explicitly supplied by the user; identify missing requirements instead of guessing.
+- Do not start or resume training, consume compute, incur costs, deploy, or invoke inference unless explicitly requested and the relevant authorized configuration is available. Do not claim target compatibility or successful execution without validation evidence.
+- Protect datasets, checkpoints, model artifacts, and credentials; keep them in authorized locations, preserve existing outputs, and respect applicable data/model licenses and approvals.
