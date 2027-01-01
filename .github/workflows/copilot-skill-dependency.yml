@@ -11,6 +11,6 @@ permissions:
 
 jobs:
   validate-skill:
-    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/copilot-skill-consumer-validation.yml@510ad1b45fc26fc36f0169b5690708c0e7a2dfe5
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/copilot-skill-consumer-validation.yml@c505065635d9c6a077626048aabf370d046658ac
     with:
       consumer_id: wsl-benchmark-agents
